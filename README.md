@@ -1,4 +1,4 @@
-# 🪞 DesignMirror
+# DesignMirror
 
 > See a website you love? Clone its entire design system in seconds...
 
